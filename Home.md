@@ -2,7 +2,7 @@
 
 JupyterGraffiti is an extension for Jupyter Notebooks that adds interactive screencast recordings, customized floating tooltips, inline shell terminals and special buttons for controlling them, and other teaching tools.
 
-To learn more about how to use it, visit the [repository](github.com/willkessler/jupytergraffiti) or go to the [YouTube Channel](https://www.youtube.com/channel/UC40HJyeWzX63H5F0ZXMmqVg).
+To learn more about how to use it, visit the [repository](https://github.com/willkessler/jupytergraffiti) or go to the [YouTube Channel](https://www.youtube.com/channel/UC40HJyeWzX63H5F0ZXMmqVg).
 
 If all you are interested in is inline terminals and buttons to control them, the new [JupyterTerminals](https://github.com/willkessler/jupyterterminals) plugin may be of interest to you.
 
